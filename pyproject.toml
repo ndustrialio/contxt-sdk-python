@@ -1,6 +1,6 @@
 [project]
 name = "contxt-sdk"
-version = "6.9.2"
+version = "6.10.0"
 description = "Contxt SDK from ndustrial"
 readme = "README.md"
 requires-python = ">=3.10,<4.0.0"
