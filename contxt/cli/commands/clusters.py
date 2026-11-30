@@ -21,7 +21,7 @@ def clusters() -> None:
 @click.pass_obj
 def get(clients: Clients, fields: List[str], sort: str, cluster_slug: Optional[str]) -> None:
     """Get clusters"""
-    (items, fields) = (
+    items, fields = (
         ([clients.contxt_deployments.get_cluster(clients.org_id, cluster_slug)], None)  # type: ignore
         if cluster_slug
         else (clients.contxt_deployments.get_clusters(clients.org_id), fields)
