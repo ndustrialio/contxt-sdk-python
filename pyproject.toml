@@ -3,7 +3,7 @@ name = "contxt-sdk"
 version = "6.9.2"
 description = "Contxt SDK from ndustrial"
 readme = "README.md"
-requires-python = ">=3.9.2,<4.0.0"
+requires-python = ">=3.10,<4.0.0"
 dependencies = [
   "auth0-python>=4,<5",
   "click>=7,<9",
@@ -37,7 +37,7 @@ dependencies = [
   include = "contxt"
 
 [tool.poetry.group.dev.dependencies]
-black = "^25"
+black = "^26"
 flake8 = "^7.1.2"
 isort = "^6"
 mkdocs = "^1.4.2"
@@ -45,7 +45,7 @@ mkdocs-click = "0.8.1"
 mypy = "^1.15.0"
 poethepoet = "^0.25"
 pre-commit = "^4"
-pytest = "^8"
+pytest = "^9"
 types-click = "^7.1.8"
 types-jwt = "^0.1.3"
 types-setuptools = ">=76,<81"
