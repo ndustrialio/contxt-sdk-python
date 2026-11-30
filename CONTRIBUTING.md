@@ -35,7 +35,7 @@ To ensure code quality, we use the following tools:
 - Linting: [flake8](http://flake8.pycqa.org/en/latest/) and [mypy](https://mypy.readthedocs.io/en/stable/)
 - Testing: [pytest](https://docs.pytest.org/en/latest/)
 
-Our [CI pipeline](.github/workflows/ci.yaml) will run these tools on each commit. To run these locally, we recommend [pre-commit](https://pre-commit.com/):
+Our [CI pipeline](.github/workflows/ci.yaml) will run these tools on each commit. To run these locally, we recommend [pre-commit](https://pre-commit.com/) (requires Python 3.11+ in your dev environment):
 
 ```sh
 poetry run pre-commit install
