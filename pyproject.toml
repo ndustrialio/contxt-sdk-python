@@ -44,7 +44,7 @@ mkdocs = "^1.4.2"
 mkdocs-click = "0.8.1"
 mypy = "^1.15.0"
 poethepoet = "^0.25"
-pre-commit = "^4"
+pre-commit = { version = "^4", python = ">=3.11" }  # filelock security fixes (via virtualenv) need 3.11+
 pytest = "^9"
 types-click = "^7.1.8"
 types-jwt = "^0.1.3"
